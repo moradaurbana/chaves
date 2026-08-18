@@ -37,7 +37,7 @@ export function DocumentPreview({ data }: DocumentPreviewProps) {
           {/* Top */}
           <div className="flex justify-between items-start">
             <div className="mt-8 bg-white/90 p-4 rounded-xl shadow-lg">
-              <img src="/logo_horizontal_color_transparent.png" alt="Morada Urbana" className="h-[48px] object-contain" />
+              <img src={`${import.meta.env.BASE_URL}logo_horizontal_color_transparent.png`} alt="Morada Urbana" className="h-[48px] object-contain" />
             </div>
           </div>
 
@@ -71,7 +71,7 @@ export function DocumentPreview({ data }: DocumentPreviewProps) {
           <header className="flex justify-between items-start mb-16">
             <h2 className="text-[28px] font-bold text-[#8a8d91] tracking-tight mt-1">Termo de entrega de chaves</h2>
             <div className="flex items-center">
-              <img src="/logo_horizontal_color_transparent.png" alt="Morada Urbana" className="h-[48px] object-contain" />
+              <img src={`${import.meta.env.BASE_URL}logo_horizontal_color_transparent.png`} alt="Morada Urbana" className="h-[48px] object-contain" />
             </div>
           </header>
 

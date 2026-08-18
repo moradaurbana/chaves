@@ -124,7 +124,7 @@ export default function App() {
         
         <div className="p-8 shrink-0 relative overflow-hidden">
           <div className="w-[52px] h-[52px] mb-4">
-            <img src="/icon_app_dark_1024.png" alt="App Icon" className="w-full h-full object-contain rounded-[14px] shadow-lg shadow-black/20" />
+            <img src={`${import.meta.env.BASE_URL}icon_app_dark_1024.png`} alt="App Icon" className="w-full h-full object-contain rounded-[14px] shadow-lg shadow-black/20" />
           </div>
           <h1 className="text-2xl font-bold tracking-tight text-white">Gerador de Termo</h1>
           <p className="text-slate-400 text-sm mt-1">Gestão Imobiliária Digital</p>
